@@ -4,11 +4,15 @@ Ett REST API för en bilverkstad byggt med Spring Boot, Spring Data JPA och H2.
 
 ## Starta projektet
 
-Kör följande kommando i terminalen:
+Dubbelklicka på start.bat eller kör:
 
-```powershell
-.\mvnw.cmd spring-boot:run
-```
+```.\start.bat ```
+
+Linux:
+
+ ``` chmod +x start.sh  ```
+
+ ``` ./start.sh ```
 
 Projektet startar på `http://localhost:8080`.
 
